@@ -35,7 +35,7 @@
    42  vi /root/answers.txt
    43  packstack --answer-file /root/answers.txt
    44  history
-[root@controller ~]# 
+
 
 
 
