@@ -40,10 +40,6 @@
 
 
 [root@compute ~]# history
-    1  ping 8.8.8.8
-    2  sync;reboot
-    3  sync;poweroff
-    4  exit;
     5  cd /etc/sysconfig/network-scripts/
     6  ls -l ifcfg-*
     7  vi ifcfg-ens33
