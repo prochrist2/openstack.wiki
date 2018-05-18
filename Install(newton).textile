@@ -83,7 +83,7 @@ NETMASK=255.255.255.0
 # yum update -y
 
 # yum install -y openstack-packstack
-
+(allinone 설치 시는 packstack --allinone)
 # packstack --gen-answer-file /root/answers.txt
 
 # vi /root/answers.txt
