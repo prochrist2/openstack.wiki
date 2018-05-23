@@ -12,7 +12,7 @@ openstack role add —project project1 —user user1 project1_role
 openstack network create —share —external public_network
 openstack subnet create —network public_network —no-dhcp —allocation-pool start=172.25.0.100,end=172.25.0.150 —subnet-range 172.25.0.0/24 —gateway=172.25.0.2 public_subnet
 6) FLAVOR 생성
-openstack flavor create —id 6 —ram 2048 —disk 20 —vcpus 1 —public m1.myflavor
+openstack flavor create —id 6 —ram 2048 —disk 10 —vcpus 2 m1.myflavor
 7) 사용자 keystonerc 파일 생성
 [root@controller ~(keystone_test_user)]# cat keystonerc_test_user
 unset OS_SERVICE_TOKEN
