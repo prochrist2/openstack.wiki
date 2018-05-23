@@ -98,10 +98,16 @@ mkdir /mnt/disk2
 mount /dev/vdb1 /mnt/busan
 vi /mnt/busan/hello ### 데이타 확인
 
-18) SWIFT Container
+18) snapshot
+openstack volume list
+openstack volume snapshot list
+openstack volume snapshot create --force --name volume-snapshot date-volume
+openstack volume snapshot list
+
+19) SWIFT Container
 swift list
 openstack container create busan_container
 (openstack swift create container pjh_container)
-swift upload pjh_container /root/answers.txt
-swift list pjh_container
-swift download pjh_container /root/answers.txt
+swift upload busan_container /root/answers.txt
+swift list busan_container
+swift download busan_container /root/answers.txt
