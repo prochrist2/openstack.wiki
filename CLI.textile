@@ -49,8 +49,8 @@ NETMASK=255.255.255.0
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
 
-192.168.200.10	controller controller.example.com
-192.168.200.11	compute compute.example.com
+192.168.0.10	controller controller.example.com
+192.168.0.11	compute compute.example.com
 
 controller 노드 power off 후 clone 복제. hostname compute 변경
 
