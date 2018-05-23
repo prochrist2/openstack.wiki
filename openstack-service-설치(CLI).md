@@ -1,4 +1,5 @@
-2. openstack CLI 
+openstack CLI 
+
 1) 프로젝트 생성
 openstack project create project1
 2) 사용자 생성
