@@ -1,4 +1,6 @@
 1. openstack 설치 방법
+0) hostname 변경
+hostnamectl set-hostname controller
 
 1) SELinux Permissive 모드 전환
 
