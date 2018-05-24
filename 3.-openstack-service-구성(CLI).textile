@@ -47,7 +47,7 @@ openstack security group rule create —protocol icmp —ingress sec1
 openstack keypair create key1 > /root/key1.pem
 openstack keypair list
 13) Floating ip 생성
-openstack floating ip create public_network
+openstack floating ip create public
 openstack floating ip list
 14) 인스턴스 생성
 openstack server create —image centos_img —flavor m1.myflavor —security-group sec1 —key-name key1 —nic net-id=7af72c85-6a03-4020-a67e-21c9ef088db5 centos_server
