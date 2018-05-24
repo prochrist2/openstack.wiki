@@ -54,3 +54,4 @@ NETMASK=255.255.255.0
 
 controller 노드 power off 후 clone 복제. hostname compute 변경
 
+# systemctl restart network
