@@ -49,7 +49,7 @@ NETMASK=255.255.255.0
 192.168.0.11	compute compute.example.com
 
 controller 노드 power off 후 clone 복제. 
-hostname compute 변경
+hostname compute 변경(hostnamectl set-hostname controller)
 vi /etc/sysconfig/network-script/ifcfg-ens33 IP변경 (172.25.0.11)
 vi /etc/sysconfig/network-script/ifcfg-ens34 IP변경 (172.25.0.12)
 
