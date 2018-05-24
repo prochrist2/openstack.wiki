@@ -1,5 +1,6 @@
  openstack 설치
-#yum install -y https://rdoproject.org/repos/rdo-release.rpm
+# yum install -y centos-release-openstack-queens
+(yum install -y https://rdoproject.org/repos/rdo-release.rpm)
 
 (or yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-newton/rdo-release-newton-5.noarch.rpm)
 (or yum install -y centos-release-openstack-newton)
