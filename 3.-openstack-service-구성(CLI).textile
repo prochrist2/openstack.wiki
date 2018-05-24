@@ -30,7 +30,7 @@ openstack network create —internal private
 openstack subnet create —dhcp —subnet-range 10.0.0.0/24 —network private private_subnet
 9) 라우터 생성
 openstack router create vRouter
-openstack router set —external-gateway external_network vRouter
+openstack router set —external-gateway external vRouter
 (neutron router-gateway-set vRouter public_network)
 openstack router show vRouter
 openstack router add subnet vRouter private_subnet
