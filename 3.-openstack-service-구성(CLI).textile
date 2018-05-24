@@ -26,8 +26,8 @@ export PS1=’[\u@\h \W(keystone_user1)]\$ ’
 export OS_TENANT_NAME=project1
 export OS_REGION_NAME=RegionOne
 8) Private 네트워크 생성
-openstack network create —internal private_network
-openstack subnet create —dhcp —subnet-range 10.0.0.0/24 —network private_network private_subnet
+openstack network create —internal private
+openstack subnet create —dhcp —subnet-range 10.0.0.0/24 —network private private_subnet
 9) 라우터 생성
 openstack router create vRouter
 openstack router set —external-gateway external_network vRouter
