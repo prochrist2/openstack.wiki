@@ -11,7 +11,7 @@
 
 (allinone 설치 시 #packstack --allinone)
 
-#packstack —gen-answer-file /root/answers.txt
+#packstack --gen-answer-file /root/answers.txt
 
 #vi /root/answers.txt
 CONFIG_DEFAULT_PASSWORD=openstack
@@ -25,7 +25,7 @@ CONFIG_NEUTRON_OVS_TUNNEL_IF=eth1
 CONFIG_PROVISION_DEMO=n
 CONFIG_HORIZON_SSL=n
 
-#packstack -answer-file /root/answers.txt
+#packstack --answer-file /root/answers.txt
 
 #for SERVICE in `systemctl -a | grep -e openstack -e neutron -e httpd | awk '{ print$1 }'`; do systemctl restart $SERVICE; done
 
