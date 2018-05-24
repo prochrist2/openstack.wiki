@@ -51,6 +51,7 @@ openstack floating ip create public
 openstack floating ip list
 14) 인스턴스 생성
 openstack server create —image centos_img —flavor m1.myflavor —security-group sec1 —key-name key1 —nic net-id=7af72c85-6a03-4020-a67e-21c9ef088db5 centos_server
+(net-id는 openstack network list 중에서 private id)
 15) Floating IP 할당
 openstack server add floating ip centos_server 172.25.0.102
 openstack floating ip list
