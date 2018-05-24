@@ -113,4 +113,4 @@ openstack container create busan_container
 (openstack swift create container busan_container)
 swift upload busan_container /root/answers.txt
 swift list busan_container
-swift download busan_container /root/answers.txt
+swift download busan_container root/answers.txt
