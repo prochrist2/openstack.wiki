@@ -14,7 +14,7 @@
 #packstack —gen-answer-file /root/answers.txt
 
 #vi /root/answers.txt
-CONFIG_DEFAULT_PASSWORD=password
+CONFIG_DEFAULT_PASSWORD=openstack
 CONFIG_NTP_SERVERS=kr.pool.ntp.org # time.bora.net
 CONFIG_COMPUTE_HOSTS=172.25.0.10,172.25.0.11
 CONFIG_KEYSTONE_ADMIN_PW=openstack
