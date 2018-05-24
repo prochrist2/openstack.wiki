@@ -50,10 +50,10 @@ openstack keypair list
 openstack floating ip create public
 openstack floating ip list
 14) 인스턴스 생성
-openstack server create —image centos_img —flavor m1.myflavor —security-group sec1 —key-name key1 —nic net-id=7af72c85-6a03-4020-a67e-21c9ef088db5 centos_server
+openstack server create —image centos_img —flavor m1.myflavor —security-group sec1 —key-name key1 —nic net-id=7af72c85-6a03-4020-a67e-21c9ef088db5 centos_instance
 (net-id는 openstack network list 중에서 private id)
 15) Floating IP 할당
-openstack server add floating ip centos_server 172.25.0.102
+openstack server add floating ip centos_instance 172.25.0.102
 openstack floating ip list
 openstack server list
 
@@ -104,13 +104,13 @@ vi /mnt/busan/hello ### 데이타 확인
 18) snapshot
 openstack volume list
 openstack volume snapshot list
-openstack volume snapshot create --force --name volume-snapshot date-volume
+openstack volume snapshot create --force --volume data-volume volume-snapshot
 openstack volume snapshot list
 
 19) SWIFT Container
 swift list
 openstack container create busan_container
-(openstack swift create container pjh_container)
+(openstack swift create container busan_container)
 swift upload busan_container /root/answers.txt
 swift list busan_container
 swift download busan_container /root/answers.txt
