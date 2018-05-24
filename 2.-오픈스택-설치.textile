@@ -1,14 +1,12 @@
- openstack 설치
+openstack 설치
 # yum install -y centos-release-openstack-queens
 (yum install -y https://rdoproject.org/repos/rdo-release.rpm)
-
 (or yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-newton/rdo-release-newton-5.noarch.rpm)
 (or yum install -y centos-release-openstack-newton)
 
 #yum update -y
 
 #yum install -y openstack-packstack
-
 (allinone 설치 시 #packstack --allinone)
 
 #packstack --gen-answer-file /root/answers.txt
@@ -27,8 +25,8 @@ CONFIG_HORIZON_SSL=n
 
 #packstack --answer-file /root/answers.txt
 
-#for SERVICE in `systemctl -a | grep -e openstack -e neutron -e httpd | awk '{ print$1 }'`; do systemctl restart $SERVICE; done
-
 #yum -y install openstack-utils
 #openstack-status
 #openstack-service restart
+
+(#for SERVICE in `systemctl -a | grep -e openstack -e neutron -e httpd | awk '{ print$1 }'`; do systemctl restart $SERVICE; done)
