@@ -9,24 +9,20 @@ setenforce 0
 SELINUX=disabled 변경 
 
 
-2) 네트워크 환경 구성
-①vi /etc/default/grub
-GRUB_CMDLINE_LINUX 끝 부분에 ‘net.ifnames=0 biosdevname=0’ 추가
-
-②grub2-mkconfig -o /boot/grub2/grub.cfg
+2) firewalld, NetworkManager 중이
 ③systemctl disable firewalld
   systemctl stop firewalld
 ④systemctl disable NetworkManager
   systemctl stop NetworkManager
 
+3) interface 정보 수정
 ⑤cd /etc/sysconfig/network-scripts/
-mv ifcfg-ens33 ifcfg-eth0
-mv ifcfg-ens34 ifcfg-eth1 
-vi ifcfg-eth0
+
+vi ifcfg-ens33
 TYPE=Ethernet
 BOOTPROTO=static
-NAME=eth0
-DEVICE=eth0
+NAME=ens33
+DEVICE=ens33
 ONBOOT=yes
 IPADDR=172.25.0.10
 NETMASK=255.255.255.0
@@ -34,11 +30,11 @@ GATEWAY=172.25.0.2
 DNS1=8.8.8.8
 
 
-vi ifcfg-eth1
+vi ifcfg-ens34
 TYPE=Ethernet
 BOOTPROTO=static
-NAME=eth1
-DEVICE=eth1
+NAME=ens34
+DEVICE=ens34
 ONBOOT=yes
 IPADDR=192.168.0.10
 NETMASK=255.255.255.0
@@ -52,6 +48,24 @@ NETMASK=255.255.255.0
 192.168.0.10	controller controller.example.com
 192.168.0.11	compute compute.example.com
 
-controller 노드 power off 후 clone 복제. hostname compute 변경
+controller 노드 power off 후 clone 복제. 
+hostname compute 변경
+vi /etc/sysconfig/network-script/ifcfg-ens33 IP변경 (172.25.0.11)
+vi /etc/sysconfig/network-script/ifcfg-ens34 IP변경 (172.25.0.12)
 
-# systemctl restart network
+#systemctl restart network
+
+
+
+※ 네트워크 환경 구성
+①vi /etc/default/grub
+GRUB_CMDLINE_LINUX 끝 부분에 ‘net.ifnames=0 biosdevname=0’ 추가
+
+②grub2-mkconfig -o /boot/grub2/grub.cfg
+
+mv ifcfg-ens33 ifcfg-eth0
+mv ifcfg-ens34 ifcfg-eth1 
+
+sync;reboot
+
+#systemctl restart network
