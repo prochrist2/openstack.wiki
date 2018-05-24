@@ -37,7 +37,7 @@ openstack router add subnet vRouter private_subnet
 openstack router show vRouter
 openstack subnet list
 10) 이미지 생성
-openstack image create —file=/home/busan/Downloads/CentOS-7-x86_64-GenericCloud.qcow2 —disk-format qcow2 —unprotected centos_img
+openstack image create —file=/root/CentOS-7-x86_64-GenericCloud.qcow2 —disk-format qcow2 —unprotected centos_img
 11) 보안그룹 생성
 openstack security group create sec1
 openstack security group rule create —protocol tcp —dst-port 80 —ingress sec1
