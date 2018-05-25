@@ -58,6 +58,7 @@ openstack server create —image centos_img —flavor m1.myflavor —security-gr
 (net-id는 openstack network list 중에서 private id)
 15) Floating IP 할당
 openstack server add floating ip centos_instance 172.25.0.102
+(172.25.0.102는 openstack floating ip list 에 나오는 IP로 선택)
 openstack floating ip list
 openstack server list
 
