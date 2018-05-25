@@ -48,6 +48,7 @@ openstack security group rule create —protocol tcp —dst-port 22 —ingress s
 openstack security group rule create —protocol icmp —ingress sec1
 12) keypair 생성
 openstack keypair create key1 > /root/key1.pem
+chmod 600 key1.pem
 openstack keypair list
 13) Floating ip 생성
 openstack floating ip create public
