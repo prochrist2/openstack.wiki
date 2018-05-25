@@ -75,7 +75,7 @@ systemctl enable httpd
 
 16) 볼륨 생성
 openstack volume create --size 1 --type iscsi data-volume
-openstack volume create --size 10 --type iscsi--image centos_img root-volume
+openstack volume create --size 10 --type iscsi --image centos_img root-volume
 openstack volume list
 17) 볼륨 인스턴스 연결/제거
 openstack volume list
