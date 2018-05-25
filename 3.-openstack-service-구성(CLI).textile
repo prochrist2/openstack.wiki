@@ -16,6 +16,8 @@ openstack subnet create —network public —no-dhcp —allocation-pool start=17
 6) FLAVOR 생성
 openstack flavor create —id 6 —ram 2048 —disk 10 —vcpus 2 m1.myflavor
 7) 사용자 keystonerc 파일 생성
+cp keystonerc_admin keystonerc_user1
+vi keystonerc_user1
 [root@controller ~(keystone_user1)]# cat keystonerc_user1
 unset OS_SERVICE_TOKEN
 export OS_USERNAME=user1
