@@ -9,7 +9,7 @@ setenforce 0
 SELINUX=disabled 변경 
 
 
-2) firewalld, NetworkManager 중이
+2) firewalld, NetworkManager 중지
 ③systemctl disable firewalld
   systemctl stop firewalld
 ④systemctl disable NetworkManager
