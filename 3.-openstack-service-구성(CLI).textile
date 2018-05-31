@@ -179,7 +179,6 @@ openstack server add volume centos_instance data-volume
 lsblk
 df -h
 fdisk -l
-mkdir /mnt/disk2
 mkdir /mnt/busan
 mount /dev/vdb1 /mnt/busan
 vi /mnt/busan/hello ### 데이타 확인
