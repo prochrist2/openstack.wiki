@@ -15,6 +15,8 @@ SELINUX=disabled 변경
 ④systemctl disable NetworkManager
   systemctl stop NetworkManager
 
+
+
 3) interface 정보 수정
 ⑤cd /etc/sysconfig/network-scripts/
 
@@ -40,6 +42,9 @@ IPADDR=192.168.0.10
 NETMASK=255.255.255.0
 
 ⑥yum -y update 
+yum install -y ntp
+
+
 
 ⑦ cat /etc/hosts
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
