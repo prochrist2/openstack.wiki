@@ -41,8 +41,21 @@ ONBOOT=yes
 IPADDR=192.168.0.10
 NETMASK=255.255.255.0
 
-⑥yum -y update 
+NTP설정
 yum install -y ntp
+systemctl status ntpd
+vi /etc/ntp.conf
+#server 0.centos.pool.ntp.org iburst
+#server 1.centos.pool.ntp.org iburst
+#server 2.centos.pool.ntp.org iburst
+server kr.pool.ntp.org iburst
+systemctl restart ntpd
+ntpq -p
+date
+
+
+⑥yum -y update 
+
 
 vi /etc/ntp.conf
 
