@@ -52,6 +52,7 @@ server kr.pool.ntp.org iburst
 systemctl restart ntpd
 ntpq -p
 date
+systemctl enable ntpd
 
 
 ⑥yum -y update 
@@ -66,6 +67,7 @@ server kr.pool.ntp.org iburst
 systemctl restart ntpd
 systemctl enable ntpd
 ntpq -p
+
 
 
 
