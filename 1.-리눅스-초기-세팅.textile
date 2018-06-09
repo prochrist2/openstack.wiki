@@ -69,9 +69,7 @@ systemctl enable ntpd
 ntpq -p
 
 
-controller노드 clone 이후 ip변경시 아래 방법 참고
-ctrl + d -> shift + $ -> r 값변경  (10 -> 11)
-systemctl restart netwrok
+
 
 ⑦ cat /etc/hosts
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
@@ -85,7 +83,10 @@ hostname compute 변경(hostnamectl set-hostname controller)
 vi /etc/sysconfig/network-script/ifcfg-ens33 IP변경 (172.25.0.11)
 vi /etc/sysconfig/network-script/ifcfg-ens34 IP변경 (172.25.0.12)
 
-#systemctl restart network
+
+ip변경시 아래 방법 참고
+ctrl + d -> shift + $ -> r 값변경  (10 -> 11)
+systemctl restart netwrok
 
 
 
