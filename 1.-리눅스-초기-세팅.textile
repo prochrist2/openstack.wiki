@@ -22,7 +22,7 @@ SELINUX=disabled 변경
 
 vi ifcfg-ens33
 TYPE=Ethernet
-BOOTPROTO=static
+BOOTPROTO=none
 NAME=ens33
 DEVICE=ens33
 ONBOOT=yes
@@ -34,7 +34,7 @@ DNS1=8.8.8.8
 
 vi ifcfg-ens34
 TYPE=Ethernet
-BOOTPROTO=static
+BOOTPROTO=none
 NAME=ens34
 DEVICE=ens34
 ONBOOT=yes
