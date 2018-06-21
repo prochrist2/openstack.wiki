@@ -1,3 +1,6 @@
+Controller에서 source /root/keystonerc_admin 명령어 실행 후 CLI 명령어 수행해야합니다. 
+
+
 openstack CLI 
 
 1) 프로젝트 생성
