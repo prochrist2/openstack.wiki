@@ -1,3 +1,8 @@
+본 작업은 controller에서만 작업하면 됩니다.  
+answers 파일에 compute ip를 설정해놓아서
+controller에서 packstack --answer-file /root/answers.txt 하면
+Controller에는 Openstack Controller, compute에는 Openstack Agent가 설치가 됩니다. 
+
 openstack 설치
 
 #yum install -y centos-release-openstack-queens
