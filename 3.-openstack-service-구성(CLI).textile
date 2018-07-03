@@ -5,19 +5,36 @@ openstack CLI
 
 1) 프로젝트 생성
 openstack project create project1
+openstack project show project1
+1-1)quota 수정
+openstack quota set --instances 5 --ram 2048 project1
+openstack quota list --compute
 2) 사용자 생성
 openstack user create —password openstack —project project1 user1
 (openstack user create —password-prompt —project project1 user1)
 3) 역할 생성
 openstack role create project1_role
+openstack role show project1_role
+
 4) 프로젝트에 사용자, 역할 할당
 openstack role add —project project1 —user user1 project1_role
 openstack role add —project project1 —user user1 _member_
+
+openstack role list
+openstack project list
+openstack role assignment list
+
 5) Public 네트워크 생성
 openstack network create --external --provider-network-type flat --provider-physical-network extnet public
-openstack subnet create —network public —no-dhcp —allocation-pool start=172.25.0.100,end=172.25.0.150 —subnet-range 172.25.0.0/24 —gateway=172.25.0.2 public_subnet
+openstack subnet create —network public —no-dhcp —allocation-pool start=172.40.0.100,end=172.40.0.150 —subnet-range 172.25.0.0/24 —gateway=172.25.0.2 public_subnet
+
+openstack network show public
+openstack subnet show public_subnet
+
 6) FLAVOR 생성
 openstack flavor create —id 6 —ram 2048 —disk 10 —vcpus 2 m1.myflavor
+openstack flavor show m1.myflavor
+
 7) 사용자 keystonerc 파일 생성
 cp keystonerc_admin keystonerc_user1
 vi keystonerc_user1
