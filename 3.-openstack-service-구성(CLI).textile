@@ -7,7 +7,7 @@ openstack CLI
 openstack project create project1
 openstack project show project1
 1-1)quota 수정
-openstack quota set --instances 5 --ram 2048 project1
+openstack quota set --instances 5 --ram 4096 project1
 openstack quota list --compute
 2) 사용자 생성
 openstack user create --password openstack --project project1 user1
