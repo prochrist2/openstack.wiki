@@ -27,7 +27,7 @@ openstack role assignment list
 
 5) Public 네트워크 생성
 openstack network create --external --provider-network-type flat --provider-physical-network extnet public
-openstack subnet create --network public --no-dhcp --allocation-pool start=172.40.0.100,end=172.40.0.150 --subnet-range 172.25.0.0/24 --gateway=172.25.0.2 public_subnet
+openstack subnet create --network public --no-dhcp --allocation-pool start=172.25.0.100,end=172.25.0.150 --subnet-range 172.25.0.0/24 --gateway=172.25.0.2 public_subnet
 
 openstack network show public
 openstack subnet show public_subnet
