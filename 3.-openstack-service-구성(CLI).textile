@@ -33,7 +33,7 @@ openstack network show public
 openstack subnet show public_subnet
 
 6) FLAVOR 생성
-openstack flavor create --id 6 --ram 2048 --disk 10 --vcpus 2 m1.myflavor
+openstack flavor create --id 6 --ram 2048 --disk 10 --vcpus 2 --swap 1024 m1.myflavor
 openstack flavor show m1.myflavor
 
 7) 사용자 keystonerc 파일 생성
