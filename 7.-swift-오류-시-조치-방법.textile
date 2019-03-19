@@ -1,0 +1,54 @@
+<OpenStack Newton Swift 오류>
+
+openstack-swift-proxy 서비스 failed!!!
+
+1. Proxy 서비스 설정 변경
+swift 사용자의 패스워드가 password로 설정되어 있음.
+Packstack 응답파일에서 swift 패스워드 찾아 변경 필요.
+
+/etc/swift/proxy-server.conf
+[filter:authtoken]
+user = swift
+password = password
+==> password = 32g34903gjr3
+
+[filter:ceilometer]
+password = password
+===> password = 32g34903gjr3
+
+
+2. Account 서비스 설정 변경
+# swift-ring-builder /etc/swift/account.builder
+6002번 포트로 구성되어 있음
+
+/etc/swift/account-server.conf
+bind_ip = 127.0.0.1
+==> bind_ip = <BR-EX IP>
+bind_port = 6202
+==> bind_port = 6002
+
+3. Container 서비스 설정 변경
+# swift-ring-builder /etc/swift/container.builder
+6001번 포트로 구성되어 있음
+
+container-server.conf
+bind_ip = 127.0.0.1
+==> bind_ip = <BR-EX IP>
+bind_port = 6201
+==> bind_port = 6001
+
+4. Object 서비스 설정 변경
+# swift-ring-builder /etc/swift/object.builder
+6000번 포트로 구성되어 있음
+
+object-server.conf
+bind_ip = 127.0.0.1
+==> bind_ip = <BR-EX IP>
+bind_port = 6200
+==> bind_port = 6000
+
+5. 서비스 재시작
+# systemctl restart openstack-swift-account
+# systemctl restart openstack-swift-container
+# systemctl restart openstack-swift-object
+# systemctl restart openstack-swift-proxy
