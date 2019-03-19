@@ -1,6 +1,8 @@
 <OpenStack Newton Swift 오류>
 
 openstack-swift-proxy 서비스 failed!!!
+[root@controller ~]# openstack-service status swift | grep proxy
+MainPID=0 Id=openstack-swift-proxy.service ActiveState=failed
 
 1. Proxy 서비스 설정 변경
 swift 사용자의 패스워드가 password로 설정되어 있음.
