@@ -19,3 +19,12 @@ packstack 설치
 
 설치된 openstack 정보 확인 
 # yum list *nova*
+
+yum 설치 history 확인
+# yum history
+
+yum 설치 history 상세 확인
+# yum history info 46
+
+yum 설치 내역 rollback. 만약 46번 상태로 돌아가고자 한다면
+# yum history rollback 46
