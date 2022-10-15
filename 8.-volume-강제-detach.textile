@@ -14,16 +14,16 @@ If Cinder volume is still exist we have to remove the volume from backend databa
 #cinder list
 2.Now check the cinder volume status which is in error_deleting or Detaching and reset to available state,:
 
-#cinder reset-state –state available <volumeid>
+#cinder reset-state –state available 'volumeid'
 3.Login to mysql database and use cinder database,:
 
 #mysql>use cinder;
 4.set the cinder volume state available,:
 
-#mysql>update volumes set attach_status=’detached’,status=’available’ where id ='<volumeid’;
+#mysql>update volumes set attach_status=’detached’,status=’available’ where id ='volumeid’;
 5.Comeout from mysql prompt and try to delete the volume using volume id,:
 
 #cinder delete <volumeid>
 6.If the above step did not work to delete the volume again login to the mysql and use the cinder database.And follow the below command,:
 
-#mysql>update volumes set deleted=1,status=’deleted’,deleted_at=now(),updated_at=now() where deleted=0 and id='<volumeid>’;
+#mysql>update volumes set deleted=1,status=’deleted’,deleted_at=now(),updated_at=now() where deleted=0 and id='volumeid’;
