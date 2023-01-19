@@ -1,0 +1,2 @@
+1. openstack volume service set --enable lab-osc01@lvm cinder-volume 
+2. openstack volume type create --public lvm
