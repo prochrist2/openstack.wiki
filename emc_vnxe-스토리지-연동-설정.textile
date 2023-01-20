@@ -1,0 +1,15 @@
+Backend Name: emc_vnxe
+
+SAN Primary IP: 128.0.0.210
+
+SAN Secondary IP: 128.0.0.211
+
+Backend Type: EMC VNXE
+
+SAN Login: admin
+
+SAN Password: Password123!
+
+Pool Name: StoragePool00
+
+Ignore SSL Warning: 체크
