@@ -13,3 +13,31 @@ SAN Password: Password123!
 Pool Name: StoragePool00
 
 Ignore SSL Warning: 체크
+
+
+===============================
+cat /etc/cinder/cinder.conf
+
+[lvm]
+volume_backend_name=lvm
+volume_driver=cinder.volume.drivers.lvm.LVMVolumeDriver
+iscsi_ip_address=128.0.0.7
+iscsi_helper=lioadm
+volumes_dir=/var/lib/cinder/volumes
+volume_clear = zero
+volume_clear_size = 20
+
+[emc_vnxe]
+volume_backend_name="emc_vnxe"
+volume_driver=cinder.volume.drivers.dell_emc.vnxe.driver.EMCVNXeDriver
+volume_clear=zero
+volume_clear_size=20
+san_ip="128.0.0.210"
+san_secondary_ip="128.0.0.211"
+san_login="admin"
+san_password="Password123!"
+storage_protocol=iSCSI
+storage_pool_names="StoragePool00"
+destroy_empty_storage_group=False
+initiator_auto_registration=True
+ignore_ssl_cert_check=True
