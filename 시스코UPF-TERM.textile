@@ -1,0 +1,8 @@
+1. VM STOP
+openstack server stop TEST_CISCO_UPF-UPF_C-00 TEST_CISCO_UPF-UPF_A-00
+
+2. VOLUME DETACH
+openstack server remove volume TEST_CISCO_UPF-UPF_A-00 38b8a6b6-27e0-49a1-83bc-00b102922f54
+openstack server remove volume TEST_CISCO_UPF-UPF_C-00 44b74da0-59fb-4d0b-9a96-5e9aaa2e9490
+
+이후 TERM 진행
