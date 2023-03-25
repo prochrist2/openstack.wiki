@@ -7,9 +7,11 @@ cinder reset-state --state available 8a80255b-da8d-4a7c-a12b-9cef6e65b2f6
 mysql
 use cinder
 update volumes set attach_status='detached',status='available' where id ='b8e54bb7-88d4-4d65-95fa-c5c811930dcf';
+
 update volumes set deleted=1,status='deleted',deleted_at=now(),updated_at=now() where deleted=0 and id='b8e54bb7-88d4-4d65-95fa-c5c811930dcf';
 
 update volumes set attach_status='detached',status='available' where id ='8a80255b-da8d-4a7c-a12b-9cef6e65b2f6';
+
 update volumes set deleted=1,status='deleted',deleted_at=now(),updated_at=now() where deleted=0 and id='8a80255b-da8d-4a7c-a12b-9cef6e65b2f6';
 
 
